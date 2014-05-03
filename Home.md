@@ -1,1 +1,1 @@
-Welcome to the languagetool wiki!
+See http://wiki.languagetool.org/
