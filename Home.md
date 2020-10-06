@@ -1,1 +1,1 @@
-See http://wiki.languagetool.org/
+See http://dev.languagetool.org
